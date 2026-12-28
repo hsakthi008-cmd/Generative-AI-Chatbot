@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AERORA AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">Q</div>
+        <div class="brand-name">AERORA AI</div>
+        <button class="icon-btn collapse-btn" id="collapse-sidebar" aria-label="Collapse sidebar">‹</button>
+      </div>
+      <button class="new-chat" id="new-chat"><span>＋</span> New chat</button>
+      <div class="history-heading">Your conversations</div>
+      <nav class="history" id="history" aria-label="Conversation history"></nav>
+      <div class="sidebar-bottom">
+        <button class="sidebar-item" id="clear-chat">⌫ <span>Clear current chat</span></button>
+        <button class="sidebar-item" id="theme-toggle">◐ <span>Toggle theme</span></button>
+      </div>
+    </aside>
+
+    <button class="mobile-menu" id="mobile-menu" aria-label="Open sidebar">☰</button>
+    <main class="main">
+      <header class="topbar">
+        <div class="model-name">AERORA <span>AI</span></div>
+        <button class="icon-btn" id="expand-sidebar" aria-label="Expand sidebar">›</button>
+      </header>
+
+      <section class="chat-scroll" id="chat-scroll">
+        <div class="welcome" id="welcome">
+          <div class="welcome-mark">Q</div>
+          <h1>A little intelligence goes a long way.</h1>
+          <div class="suggestions">
+            <button data-prompt="Learn something new simply">Learn something new</button>
+            <button data-prompt="Teach me something interesting about science">Explore a new idea</button>
+            <button data-prompt="Help me solve this mathematical problem: ">Solve a problem</button>
+            <button data-prompt="Help me write or improve this content: ">Create something</button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <div class="composer-wrap">
+        <div class="typing" id="typing" hidden><span></span><span></span><span></span> AERORA is thinking</div>
+        <form class="composer" id="chat-form">
+          <textarea id="message-input" rows="1" maxlength="4000" placeholder="Message AERORA..." aria-label="Message AERORA"></textarea>
+          <button class="send-btn" id="send-btn" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <div class="disclaimer">AERORA AI can make mistakes. Check important information.</div>
+      </div>
+    </main>
+  </div>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <script src="script.js"></script>
+</body>
+</html>
